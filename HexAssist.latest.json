@@ -1,7 +1,7 @@
 {
-  "app": "HexAssist",
   "url": "https://github.com/Caden-tech-max/HexAssist-Updates/releases/latest",
-  "version": "1.0.9857.31936",
-  "sha256": "95d5b4912090ba40918c627d140b514c43c6f2920a211252a16f2db51c17ec02",
-  "signature": "lcPh5XcLnMm0fggthXIntdYTHFZpbzuhSGx93BQz3lpSpyczoYh0C1j5t5QfZb9k4Ub/+dfDHIKPeLRPmGczqKqVgD/otIgHtipjbNP/ipPcb+DHxJWEB/p8iknLhL4neFZ44M6fMOymnrxV0+suIyxVDpz/rjg9XJgL1L5+ibQUdKCPzCkrIGE1z5qeCdG66WoPLIYY3212TyYSkbI7Jz8L5xbzRPT8x/lswSAcl1xorBDKrWtknjnZkkRFceEpJ2EfVW8pWN4jf/J97fCgjzQoBaKfYM+ri6+LH92TPVfTr+UA0U6XyEcrKJHyOZgqFmsoPdQmHr6/3ImLY91HaLEAbWPBpSq9ARmrG0o2WsOjHW4X4bXKoYXcdM15kUehijYmNhiDLzmP80FF2nije/e5k15Dhbf963b9E541P8pfsxoQUGRgKhJLoUZw1Qx3286yaNE7rlA9QaILeyiZxM4EvQQuZveOiQpE/wfQfdhAiwl0sfUoTDSs67QD2AXr"
+  "app": "HexAssist",
+  "sha256": "bec8bd380e28dc3d2da2485ddc94d52e4eb7b0f8dd6de009272e293a14211e1f",
+  "signature": "QqK9VDnEHg8KWa1RmPdFmVx+Bf751ZIeaSAEkaRprKwxbGaq4UlAzIQBRvIQPbYk2UbmZFuL5uwAjnqIMJ9PwmWiN63owBQXclosqfMPHE2TTIi9H/rDKSjKbvSJL1snU7C00GQOHl10HMXSYrZo9Ai3ROkYzP4QjEoPxp3WpcXfETu1e+RDcqQV1jqB7E+7UNs5XaHUsQzXdqFV1B6AujU5+WXdfs3JuHJHmar0OSdJB22/FnE83KIgDD9MGFH0KSeN/d7XIW64p3ZfFjVd5C374YlwQwFxF9KtR5qk0pb7RDPzsJ7plApfX8hAiksz6hXsobds0iEfW8dYQMIl3NWvF/S8QqRPdkGiYfP9MV9ntjk0J2teECnae/ahG6AdfNWx/D/6sKi5Ccn5DwBPZHjMq9skRDN7zDEnSSBdNtrATzGK+ycifYoaggQwbF0OTdj4UoOmuL5+61n+6oQiD5PHmeAno89AHMhciL7cjOj4Z5hiD0SzEmI3MMREX08j",
+  "version": "1.0.9861.41738"
 }
